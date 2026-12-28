@@ -4,12 +4,17 @@ An agent skill for designing, building, reviewing, and migrating Material 3 and 
 
 ## Install
 
-Copy `material-3` into your agent's skills folder. For Claude Code:
+```bash
+npx skills add minittupoyo/m3-skill
+```
+
+To install it for all projects in Claude Code:
 
 ```bash
-git clone https://github.com/minittupoyo/m3-skill.git
-cp -r m3-skill/material-3 ~/.claude/skills/
+npx skills add minittupoyo/m3-skill -g -a claude-code
 ```
+
+Or copy the `material-3` folder into your agent's skills folder.
 
 `scripts/m3_docs.py` needs Python 3 and network access to m3.material.io.
 
