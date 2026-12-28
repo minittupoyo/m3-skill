@@ -14,3 +14,7 @@ cp -r m3-skill/material-3 ~/.claude/skills/
 `scripts/m3_docs.py` needs Python 3 and network access to m3.material.io.
 
 This is an unofficial project, not affiliated with Google.
+
+## License
+
+[Apache-2.0](LICENSE)
