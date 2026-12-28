@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: compose-expressive-screen
+expected_outcome: |
+  A screen and theme that compile with material3 1.5.0, with emphasis concentrated on the start button.
